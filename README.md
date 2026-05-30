@@ -1,4 +1,4 @@
-https://githubtocolab.com/yourname/yourrepo/blob/main/notebook.ipynb
+https://githubtocolab.com/manasviantil/Movie-recommendation-system/blob/main/movie_recommender.ipynb
 
 # Movie-recommendation-system
 
