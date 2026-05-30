@@ -1,4 +1,4 @@
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/username/repo/blob/main/notebook.ipynb)
+https://githubtocolab.com/yourname/yourrepo/blob/main/notebook.ipynb
 
 # Movie-recommendation-system
 
