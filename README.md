@@ -1,4 +1,7 @@
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/username/repo/blob/main/notebook.ipynb)
+
 # Movie-recommendation-system
+
 The Movie Recommendation System is a machine learning-based application designed to provide personalized movie suggestions by analyzing user preferences and movie metadata. The system leverages content-based filtering techniques to identify and recommend movies that are most similar to a given input.
 
 🛠️ **Tech used**
